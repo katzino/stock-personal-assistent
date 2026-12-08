@@ -1,0 +1,18 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Stock analysis output",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Analysis results",
+            "description": "Sentiment analysis, market summary and personalized recommendation for each ticker.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        },
+        "research": {
+            "type": "string",
+            "title": "Research sources",
+            "description": "Links to the raw Google and Twitter research datasets per ticker.",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RESEARCH"
+        }
+    }
+}
